@@ -1,0 +1,22 @@
+{
+  "config": {
+    "reliability_weight": 1.2,
+    "latency_weight": 0.4,
+    "cost_weight": 0.3,
+    "max_agent_load": 0.7,
+    "cloud_retry_max": 2,
+    "cloud_timeout_ms": 3000,
+    "cloud_fallback_enabled": true,
+    "collab_min_agents": 2,
+    "collab_max_agents": 3
+  },
+  "before": {
+    "success_rate": 0.8,
+    "avg_latency": 232,
+    "total_cost": 61.08
+  },
+  "after": {
+    "success_rate": 0.8500000000000001,
+    "avg_latency": 197
+  }
+}
